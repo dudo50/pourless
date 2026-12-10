@@ -23,13 +23,15 @@
 ## Features
 
 - **One-tap logging.** Mark today as a dry day, or count beer, wine, spirits, cocktails and other drinks with simple steppers. Add a note if you like.
+- **Log your way.** Count drink types, or only how many drinks you had. Turn the note field off if you don't use it. The welcome screen asks, and Settings can change it later.
 - **Quick tally.** Tap +1 for a drink type while you're out, straight from the Today screen.
+- **Live tally.** On iOS 26 and later it pops up with your daily reminder: the tally opens in the Dynamic Island with − and + buttons, then stays on the Lock Screen, so you can add a drink without opening the app. The rest of the day it isn't there, and it never sits in the Dynamic Island. On iOS 18 to 25, where apps can't schedule a Live Activity, it stays on the Lock Screen while it's switched on. It also shows in the Smart Stack of a paired Apple Watch (watchOS 11). iPhones without a Dynamic Island get the Lock Screen and Notification Center view.
 - **Colour calendar.** Every day becomes a dot coloured by how much you drank. Switch between month and year view, and swipe between months.
-- **Your own scale.** You decide how many drinks count as light, moderate or heavy. Pick from three palettes: Tide, Dusk and Ember.
+- **Your own scale.** You decide how many drinks count as light, moderate or heavy. Pick from three palettes: Grove, Dusk and Ember.
 - **Streaks and milestones.** See your current dry streak, your best streak and a ring that counts down to the next milestone.
 - **Insights.** Dry-day rate, total drinks, weekly average, average on drinking days, your biggest day, the mix of light, moderate and heavy days, a weekday pattern and a per-drink-type breakdown. View 7 days, 30 days, 12 months or all time.
 - **Goals.** Set an optional weekly drink limit and a dry-days-per-week target.
-- **Share as image.** Render a month or a whole year as a picture, in light or dark style, then share it or save it to Photos. The image is made on the device.
+- **Share as image.** Tap **Share image** under the calendar to render a month or a whole year as a picture, in light or dark style, then share it or save it to Photos. The image is made on the device.
 - **Daily reminder.** A local notification at a time you choose. It can skip days you've already logged. Long-press the reminder to log a dry day without opening the app.
 - **Home Screen quick actions.** Long-press the app icon to log a dry day, add a drink, or open today's entry.
 - **Backups you control.** Export and import your journal as a JSON file. You also choose whether it's included in iPhone backups (off by default).
@@ -43,6 +45,7 @@ Pourless never connects to the internet. Your journal is a single JSON file in t
 - No account, server, analytics, tracking or ads.
 - No third-party SDKs or package dependencies.
 - Reminders are local notifications scheduled on the device.
+- The live tally is scheduled and updated by the app on the device. It uses no push notifications.
 - Recap images are rendered on the device. They leave it only if you share them.
 - The journal is excluded from iCloud and computer backups unless you switch that on in Settings.
 
@@ -50,7 +53,7 @@ See [PRIVACY.md](PRIVACY.md).
 
 ## Requirements
 
-- iOS 17 or later (iPhone)
+- iOS 18 or later (iPhone XS and newer)
 - Xcode 16 or later to build
 
 ## Build and run
@@ -85,9 +88,11 @@ Debug builds accept a few launch arguments, which are handy for screenshots and 
 Pourless/
   App/            App entry point, notification and quick-action handling, debug launch options
   Model/          DayKey (date math), DayEntry, LogStore (JSON file), Insights (stats), AppSettings
-  Services/       ReminderScheduler (local notifications), AppRouter, QuickActions
+  Services/       ReminderScheduler (local notifications), AppRouter, QuickActions, LiveTally
   Views/          Today, Calendar, Insights, Export (recap image), Settings, shared components
   Localizable.xcstrings   All UI text in 15 languages (String Catalog)
+PourlessWidgets/  Widget extension that draws the live tally (Lock Screen, Dynamic Island, Apple Watch)
+Shared/           Live tally attributes and button intents, used by the app and the extension
 scripts/make-icon.swift   Draws the app icon with Core Graphics
 ```
 

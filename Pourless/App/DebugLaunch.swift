@@ -7,6 +7,7 @@ import Foundation
 ///   -year                 open the calendar in year view
 ///   -open 2026-12-09      open the log sheet for a day
 ///   -export               open the share-image sheet
+///   -reminder-in 2        set the daily reminder (and the live tally pop-up) to 2 minutes from now
 enum DebugLaunch {
     static var arguments: [String] { ProcessInfo.processInfo.arguments }
 
@@ -29,6 +30,11 @@ enum DebugLaunch {
         }
         if let raw = value(after: "-open"), let day = DayKey(string: raw) { router.editingDay = day }
         if arguments.contains("-export") { router.tab = .calendar; router.showExport = true }
+        if let raw = value(after: "-reminder-in"), let minutes = Int(raw) {
+            let time = Calendar.gregorianLocal.dateComponents([.hour, .minute], from: Date().addingTimeInterval(TimeInterval(minutes * 60)))
+            AppSettings.shared.reminderEnabled = true
+            AppSettings.shared.reminderMinutes = (time.hour ?? 0) * 60 + (time.minute ?? 0)
+        }
     }
 
     static var startInYearView: Bool { arguments.contains("-year") }

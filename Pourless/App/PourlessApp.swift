@@ -15,7 +15,10 @@ struct PourlessApp: App {
                 .environment(AppRouter.shared)
         }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .active { AppServices.refresh() }
+            if phase == .active {
+                AppServices.refresh()
+                LiveTally.shared.resume()
+            }
         }
     }
 }
@@ -51,7 +54,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         DispatchQueue.main.async {
             switch action {
             case ReminderScheduler.logDryAction:
-                LogStore.shared.markDry(day)
+                LogStore.shared.markDryIfNoDrinks(day)
             case ReminderScheduler.logDrinksAction, UNNotificationDefaultActionIdentifier:
                 AppRouter.shared.open(day)
             default:

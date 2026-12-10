@@ -44,15 +44,6 @@ struct CalendarScreen: View {
             }
             .background(Theme.background)
             .navigationTitle("Calendar")
-            .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button {
-                        router.showExport = true
-                    } label: {
-                        Label("Share image", systemImage: "square.and.arrow.up")
-                    }
-                }
-            }
             .sheet(isPresented: $router.showExport) {
                 ExportView(startWithYear: showYear, month: month, year: year)
             }
@@ -101,6 +92,8 @@ struct CalendarScreen: View {
                 )
             }
             .card(padding: 16)
+
+            shareButton
 
             summaryRow(stats)
         }
@@ -153,8 +146,20 @@ struct CalendarScreen: View {
             }
             .card(padding: 16)
 
+            shareButton
+
             summaryRow(stats)
         }
+    }
+
+    /// Opens the recap image for the month or year on screen.
+    private var shareButton: some View {
+        Button {
+            router.showExport = true
+        } label: {
+            Label("Share image", systemImage: "square.and.arrow.up")
+        }
+        .buttonStyle(PillButtonStyle(background: Theme.accent))
     }
 
     private func summaryRow(_ stats: PeriodStats) -> some View {

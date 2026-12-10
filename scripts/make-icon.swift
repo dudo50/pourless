@@ -32,61 +32,35 @@ func drawIcon(size: Int, rounded: Bool) -> CGImage {
         ctx.clip()
     }
 
-    // Background: deep sea to teal.
-    let bg = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [rgb(0x0B2F37), rgb(0x1B7F7E)] as CFArray, locations: [0, 1])!
-    ctx.drawLinearGradient(bg, start: CGPoint(x: 120, y: 0), end: CGPoint(x: 900, y: 1024), options: [])
+    // Background: forest green, a touch lighter at the top left.
+    let bg = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [rgb(0x356A5C), rgb(0x284F44)] as CFArray, locations: [0, 1])!
+    ctx.drawLinearGradient(bg, start: CGPoint(x: 0, y: 0), end: CGPoint(x: 1024, y: 1024), options: [])
 
-    // Soft glow behind the glass.
-    let glow = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [rgb(0x7FE3D3, 0.35), rgb(0x7FE3D3, 0)] as CFArray, locations: [0, 1])!
-    ctx.drawRadialGradient(glow, startCenter: CGPoint(x: 512, y: 600), startRadius: 0, endCenter: CGPoint(x: 512, y: 600), endRadius: 460, options: [])
-
-    // Tumbler outline: slightly tapered with a rounded base.
-    let topY: CGFloat = 230, bottomY: CGFloat = 806
-    let topHalf: CGFloat = 238, bottomHalf: CGFloat = 196, r: CGFloat = 64
-    let glass = CGMutablePath()
-    glass.move(to: CGPoint(x: 512 - topHalf, y: topY))
-    glass.addLine(to: CGPoint(x: 512 - bottomHalf, y: bottomY - r))
-    glass.addQuadCurve(to: CGPoint(x: 512 - bottomHalf + r, y: bottomY), control: CGPoint(x: 512 - bottomHalf + 4, y: bottomY))
-    glass.addLine(to: CGPoint(x: 512 + bottomHalf - r, y: bottomY))
-    glass.addQuadCurve(to: CGPoint(x: 512 + bottomHalf, y: bottomY - r), control: CGPoint(x: 512 + bottomHalf - 4, y: bottomY))
-    glass.addLine(to: CGPoint(x: 512 + topHalf, y: topY))
-
-    // Liquid: a low, wavy fill clipped to the glass.
-    ctx.saveGState()
-    let inner = glass.mutableCopy()!
-    inner.closeSubpath()
-    ctx.addPath(inner)
-    ctx.clip()
-    let level: CGFloat = 640
-    let wave = CGMutablePath()
-    wave.move(to: CGPoint(x: 200, y: level))
-    var x: CGFloat = 200
-    while x <= 830 {
-        wave.addLine(to: CGPoint(x: x, y: level + sin((x - 200) / 630 * .pi * 2.2) * 18))
-        x += 6
-    }
-    wave.addLine(to: CGPoint(x: 830, y: 900))
-    wave.addLine(to: CGPoint(x: 200, y: 900))
-    wave.closeSubpath()
-    ctx.addPath(wave)
-    let liquid = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [rgb(0xA8F0E2), rgb(0x55C9B6)] as CFArray, locations: [0, 1])!
-    ctx.clip()
-    ctx.drawLinearGradient(liquid, start: CGPoint(x: 0, y: level - 20), end: CGPoint(x: 0, y: bottomY), options: [])
-    ctx.restoreGState()
-
-    // Glass stroke.
-    ctx.addPath(glass)
-    ctx.setStrokeColor(rgb(0xFFFFFF))
-    ctx.setLineWidth(40)
-    ctx.setLineCap(.round)
-    ctx.setLineJoin(.round)
-    ctx.strokePath()
-
-    // Three calendar dots above the rim: dry, light, dry.
-    let dots: [(CGFloat, UInt32)] = [(420, 0x7FE3D3), (512, 0xF4C95D), (604, 0x7FE3D3)]
-    for (cx, color) in dots {
-        ctx.setFillColor(rgb(color))
-        ctx.fillEllipse(in: CGRect(x: cx - 30, y: 128, width: 60, height: 60))
+    // A three-by-three calendar of days: mostly dry, one light day, one
+    // heavier day, and today (bottom right) still open.
+    let cream: UInt32 = 0xF3EBD8, amber: UInt32 = 0xEDC66A, terracotta: UInt32 = 0xE08A55
+    let centers: [CGFloat] = [304, 512, 720]
+    let radius: CGFloat = 88
+    for (row, cy) in centers.enumerated() {
+        for (col, cx) in centers.enumerated() {
+            let rect = CGRect(x: cx - radius, y: cy - radius, width: radius * 2, height: radius * 2)
+            switch (row, col) {
+            case (2, 2):
+                let line: CGFloat = 38
+                ctx.setStrokeColor(rgb(cream))
+                ctx.setLineWidth(line)
+                ctx.strokeEllipse(in: rect.insetBy(dx: line / 2, dy: line / 2))
+            case (0, 2):
+                ctx.setFillColor(rgb(terracotta))
+                ctx.fillEllipse(in: rect)
+            case (1, 1):
+                ctx.setFillColor(rgb(amber))
+                ctx.fillEllipse(in: rect)
+            default:
+                ctx.setFillColor(rgb(cream))
+                ctx.fillEllipse(in: rect)
+            }
+        }
     }
     return ctx.makeImage()!
 }

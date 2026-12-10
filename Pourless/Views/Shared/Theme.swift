@@ -23,23 +23,35 @@ extension Color {
     }
 }
 
+/// The brand colours: forest, sage, amber and terracotta, on a pale sage page.
+enum Brand {
+    static let forest: UInt32 = 0x2F5D50
+    static let sage: UInt32 = 0x5A957A
+    static let amber: UInt32 = 0xEDC66A
+    static let terracotta: UInt32 = 0xE08A55
+    static let brick: UInt32 = 0xA7432F
+    static let cream: UInt32 = 0xF3EBD8
+    /// Dark text for light fills.
+    static let ink: UInt32 = 0x1D2A24
+}
+
 enum Theme {
     static let accent = Color.accentColor
-    static let background = Color.adaptive(light: 0xF3F0EA, dark: 0x0C1315)
-    static let card = Color.adaptive(light: 0xFFFFFF, dark: 0x162024)
+    static let background = Color.adaptive(light: 0xEEF1EA, dark: 0x0E1612)
+    static let card = Color.adaptive(light: 0xFFFFFF, dark: 0x17211C)
     static let emptyCell = Color.primary.opacity(0.07)
     static let cornerRadius: CGFloat = 24
 }
 
 /// Color sets for the four kinds of day. None of them is a plain traffic light.
 enum Palette: String, CaseIterable, Identifiable, Sendable {
-    case tide, dusk, ember
+    case grove, dusk, ember
 
     var id: String { rawValue }
 
     var name: LocalizedStringResource {
         switch self {
-        case .tide: "Tide"
+        case .grove: "Grove"
         case .dusk: "Dusk"
         case .ember: "Ember"
         }
@@ -47,19 +59,22 @@ enum Palette: String, CaseIterable, Identifiable, Sendable {
 
     private var hexes: [UInt32] {
         switch self {
-        case .tide: [0x1FA39A, 0xF2C65A, 0xE07A5F, 0x7A2E5C]
+        case .grove: [Brand.sage, Brand.amber, Brand.terracotta, Brand.brick]
         case .dusk: [0x5A7DB5, 0xC2A9E0, 0xE58FAA, 0x6B2D5C]
         case .ember: [0x3D5A80, 0xFFD6A5, 0xFF924C, 0xD62839]
         }
     }
 
-    func fill(_ level: Level) -> Color { Color(hex: hexes[level.rawValue]) }
+    func hex(_ level: Level) -> UInt32 { hexes[level.rawValue] }
 
-    /// Text color that reads well on top of `fill(level)`.
-    func onFill(_ level: Level) -> Color {
-        let light: Set<Level> = self == .tide ? [.light] : [.light, .moderate]
-        return light.contains(level) ? Color(hex: 0x2A2320) : .white
+    func fill(_ level: Level) -> Color { Color(hex: hex(level)) }
+
+    /// Text colour that reads well on top of `fill(level)`.
+    func onFillHex(_ level: Level) -> UInt32 {
+        [.light, .moderate].contains(level) ? Brand.ink : 0xFFFFFF
     }
+
+    func onFill(_ level: Level) -> Color { Color(hex: onFillHex(level)) }
 }
 
 extension View {
@@ -72,18 +87,48 @@ extension View {
     }
 }
 
-/// The lower-case brand wordmark.
+/// The brand mark: the dot-calendar logo in small, then the name.
 struct Wordmark: View {
     var size: CGFloat = 20
     var color: Color = Theme.accent
 
     var body: some View {
-        HStack(spacing: size * 0.2) {
-            Circle().fill(color).frame(width: size * 0.42, height: size * 0.42)
+        HStack(spacing: size * 0.32) {
+            DotGrid(color: color)
+                .frame(width: size * 0.92, height: size * 0.92)
             Text(verbatim: "pourless")
-                .font(.system(size: size, weight: .heavy, design: .rounded))
+                .font(.system(size: size, weight: .bold, design: .rounded))
                 .foregroundStyle(color)
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: "Pourless"))
+    }
+}
+
+/// The logo's three-by-three grid of days: mostly dry, one heavier day in
+/// terracotta, and today (bottom right) still an open ring.
+struct DotGrid: View {
+    var color: Color
+    var highlight = Color(hex: Brand.terracotta)
+
+    var body: some View {
+        Canvas { context, size in
+            let step = min(size.width, size.height) / 3
+            let radius = step * 0.36
+            for row in 0..<3 {
+                for col in 0..<3 {
+                    let center = CGPoint(x: step * (CGFloat(col) + 0.5), y: step * (CGFloat(row) + 0.5))
+                    let rect = CGRect(x: center.x - radius, y: center.y - radius, width: radius * 2, height: radius * 2)
+                    if row == 2 && col == 2 {
+                        let line = radius * 0.6
+                        context.stroke(Path(ellipseIn: rect.insetBy(dx: line / 2, dy: line / 2)), with: .color(color), lineWidth: line)
+                    } else {
+                        context.fill(Path(ellipseIn: rect), with: .color(row == 0 && col == 2 ? highlight : color))
+                    }
+                }
+            }
+        }
+        .accessibilityHidden(true)
     }
 }
 
