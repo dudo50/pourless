@@ -1820,6 +1820,94 @@
         }
       }
     },
+    "A short line about how the day went.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سطر قصير عن كيف مرّ اليوم."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "দিনটা কেমন গেল, তা নিয়ে এক লাইন।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine kurze Zeile dazu, wie der Tag war."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una línea sobre cómo fue el día."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une petite ligne sur votre journée."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दिन कैसा रहा, इस पर एक छोटी पंक्ति।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satu baris singkat tentang hari ini."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その日の様子をひとこと。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दिवस कसा गेला याबद्दल एक छोटी ओळ."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma linha sobre como foi o dia."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пара слов о том, как прошёл день."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Günün nasıl geçtiğine dair kısa bir satır."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دن کیسا گزرا، اس پر ایک مختصر سطر۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用一句话记下今天过得怎样。"
+          }
+        }
+      }
+    },
     "A test reminder will arrive in 5 seconds. Lock your iPhone or go to the Home Screen to see it.": {
       "localizations": {
         "ar": {
@@ -1992,6 +2080,270 @@
           "stringUnit": {
             "state": "translated",
             "value": "关于"
+          }
+        }
+      }
+    },
+    "Add a drink": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف مشروبًا"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "একটি পানীয় যোগ করুন"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getränk hinzufügen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir una bebida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un verre"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक ड्रिंक जोड़ें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tambah minuman"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1杯追加"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक पेय जोडा"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar uma bebida"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить напиток"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçki ekle"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایک ڈرنک شامل کریں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加一杯"
+          }
+        }
+      }
+    },
+    "Add drinks from the Lock Screen or a paired Apple Watch, without opening the app.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف المشروبات من شاشة القفل أو Apple Watch المقترنة، دون فتح التطبيق."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অ্যাপ না খুলেই লক স্ক্রিন বা পেয়ার করা Apple Watch থেকে পানীয় যোগ করুন।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge Getränke über den Sperrbildschirm oder eine gekoppelte Apple Watch hinzu, ohne die App zu öffnen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade bebidas desde la pantalla bloqueada o un Apple Watch enlazado, sin abrir la app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez des verres depuis l’écran verrouillé ou une Apple Watch jumelée, sans ouvrir l’app."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप खोले बिना लॉक स्क्रीन या पेयर की गई Apple Watch से ड्रिंक जोड़ें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tambahkan minuman dari Layar Terkunci atau Apple Watch yang dipasangkan, tanpa membuka app."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを開かずに、ロック画面やペアリングしたApple Watchから追加できます。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ॲप न उघडता लॉक स्क्रीन किंवा जोडलेल्या Apple Watch वरून पेये जोडा."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione bebidas na tela bloqueada ou num Apple Watch emparelhado, sem abrir o app."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавляйте напитки с экрана блокировки или с Apple Watch в паре, не открывая приложение."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulamayı açmadan Kilit Ekranı’ndan veya eşlenmiş Apple Watch’tan içki ekleyin."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایپ کھولے بغیر لاک اسکرین یا جوڑی گئی Apple Watch سے ڈرنکس شامل کریں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无需打开 App，即可从锁定屏幕或配对的 Apple Watch 添加饮酒记录。"
+          }
+        }
+      }
+    },
+    "Add drinks here without opening the app.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف المشروبات هنا دون فتح التطبيق."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অ্যাপ না খুলেই এখানে পানীয় যোগ করুন।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge hier Getränke hinzu, ohne die App zu öffnen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade bebidas aquí sin abrir la app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez des verres ici sans ouvrir l’app."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप खोले बिना यहाँ ड्रिंक जोड़ें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tambahkan minuman di sini tanpa membuka app."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを開かずにここで追加できます。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ॲप न उघडता येथे पेये जोडा."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione bebidas aqui sem abrir o app."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавляйте напитки здесь, не открывая приложение."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulamayı açmadan buradan içki ekleyin."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایپ کھولے بغیر یہاں ڈرنکس شامل کریں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无需打开 App，在这里添加饮酒记录。"
           }
         }
       }
@@ -2436,6 +2788,94 @@
         }
       }
     },
+    "Backup saved": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ النسخة الاحتياطية"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ব্যাকআপ সেভ হয়েছে"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup gesichert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia guardada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarde enregistrée"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बैकअप सेव हो गया"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cadangan disimpan"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バックアップを保存しました"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बॅकअप जतन झाला"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup salvo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Резервная копия сохранена"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yedek kaydedildi"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیک اپ محفوظ ہو گیا"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "备份已保存"
+          }
+        }
+      }
+    },
     "Beer": {
       "localizations": {
         "ar": {
@@ -2520,6 +2960,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "啤酒"
+          }
+        }
+      }
+    },
+    "Beer, wine, spirits and more, or just a total.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بيرة ونبيذ ومشروبات روحية وغيرها، أو المجموع فقط."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "বিয়ার, ওয়াইন, স্পিরিট ও আরও, অথবা শুধু মোট সংখ্যা।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bier, Wein, Spirituosen und mehr – oder nur die Gesamtzahl."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerveza, vino, destilados y más, o solo el total."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bière, vin, spiritueux et plus, ou juste un total."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बीयर, वाइन, स्पिरिट और भी, या बस कुल संख्या।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir, anggur, minuman keras, dan lainnya, atau hanya totalnya."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビール、ワイン、蒸留酒など。または合計だけ。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बीअर, वाइन, स्पिरिट आणि बरेच, किंवा फक्त एकूण."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerveja, vinho, destilados e mais, ou só o total."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пиво, вино, крепкое и другое — или только общее число."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bira, şarap, sert içki ve daha fazlası ya da yalnızca toplam."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بیئر، وائن، اسپرٹ اور مزید، یا صرف کل تعداد۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "啤酒、葡萄酒、烈酒等，或只记总数。"
           }
         }
       }
@@ -3052,6 +3580,9 @@
         }
       }
     },
+    "Change live tally": {
+      "shouldTranslate": false
+    },
     "Cocktail": {
       "localizations": {
         "ar": {
@@ -3312,6 +3843,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法保存。请在 iOS 设置中允许 Pourless 添加照片。"
+          }
+        }
+      }
+    },
+    "Count your drinks, or mark it dry.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احسب مشروباتك، أو اجعله يومًا بلا كحول."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "পানীয় গুনুন, অথবা মদহীন দিন হিসেবে চিহ্নিত করুন।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zähl deine Getränke oder markier den Tag als alkoholfrei."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuenta tus bebidas o márcalo sin alcohol."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comptez vos verres, ou notez-le sans alcool."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपनी ड्रिंक्स गिनें, या इसे ड्राई डे बनाएँ।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hitung minuman Anda, atau tandai tanpa alkohol."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "飲んだ杯数を数えるか、休肝日にしましょう。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुमची पेये मोजा, किंवा ड्राय डे म्हणून नोंदवा."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conte suas bebidas ou marque como sem álcool."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Посчитайте напитки или отметьте трезвый день."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçkilerinizi sayın ya da alkolsüz olarak işaretleyin."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اپنے ڈرنکس گنیں، یا اسے شراب سے پاک دن لکھیں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "记下喝了几杯，或标为无酒日。"
           }
         }
       }
@@ -3752,6 +4371,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "完成"
+          }
+        }
+      }
+    },
+    "Drink added · today: %lld": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت إضافة مشروب · اليوم: %lld"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "পানীয় যোগ হয়েছে · আজ: %lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Getränk hinzugefügt · heute: %lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bebida añadida · hoy: %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verre ajouté · aujourd’hui : %lld"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ड्रिंक जोड़ी गई · आज: %lld"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minuman ditambahkan · hari ini: %lld"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1杯追加 · 今日：%lld"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पेय जोडले · आज: %lld"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bebida adicionada · hoje: %lld"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напиток добавлен · сегодня: %lld"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçki eklendi · bugün: %lld"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈرنک شامل ہو گیا · آج: %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已添加一杯 · 今天：%lld"
           }
         }
       }
@@ -4988,6 +5695,9 @@
         }
       }
     },
+    "End live tally": {
+      "shouldTranslate": false
+    },
     "Erase all entries": {
       "localizations": {
         "ar": {
@@ -5780,6 +6490,94 @@
         }
       }
     },
+    "Grove": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بستان"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "কুঞ্জবন"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hain"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arboleda"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bosquet"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपवन"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimba"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "木立"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपवन"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bosque"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Роща"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koru"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باغیچہ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "树林"
+          }
+        }
+      }
+    },
     "Heavy": {
       "localizations": {
         "ar": {
@@ -5952,6 +6750,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "感觉如何？（可选）"
+          }
+        }
+      }
+    },
+    "How do you want to log?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف تريد التسجيل؟"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি কীভাবে লগ করতে চান?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wie möchtest du eintragen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Cómo quieres registrar?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment voulez-vous noter ?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आप कैसे लॉग करना चाहते हैं?"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagaimana Anda ingin mencatat?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どのように記録しますか？"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्हाला कसे नोंदवायचे आहे?"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como você quer registrar?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как вы хотите вести записи?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasıl kaydetmek istersiniz?"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کیسے درج کرنا چاہتے ہیں؟"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你想怎么记录？"
           }
         }
       }
@@ -6660,6 +7546,182 @@
         }
       }
     },
+    "Live Activities are turned off for Pourless in iOS Settings.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأنشطة المباشرة متوقفة لـ Pourless في إعدادات iOS."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS সেটিংসে Pourless-এর লাইভ অ্যাক্টিভিটি বন্ধ আছে।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Aktivitäten sind für Pourless in den iOS-Einstellungen deaktiviert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las Actividades en vivo de Pourless están desactivadas en Ajustes de iOS."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les Activités en direct sont désactivées pour Pourless dans les Réglages d’iOS."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS सेटिंग्स में Pourless के लिए लाइव ऐक्टिविटी बंद हैं।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktivitas Langsung untuk Pourless dimatikan di Pengaturan iOS."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOSの設定でPourlessのライブアクティビティがオフになっています。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS सेटिंग्जमध्ये Pourless साठी लाइव्ह ॲक्टिव्हिटी बंद आहेत."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As Atividades ao Vivo do Pourless estão desativadas nos Ajustes do iOS."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Живые активности для Pourless выключены в Настройках iOS."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless için Canlı Etkinlikler iOS Ayarları’nda kapalı."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS سیٹنگز میں Pourless کے لیے لائیو ایکٹیویٹیز بند ہیں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless 的实时活动已在 iOS 设置中关闭。"
+          }
+        }
+      }
+    },
+    "Live tally": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العدّ المباشر"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "লাইভ গণনা"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Zähler"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuento en vivo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compteur en direct"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लाइव गिनती"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hitungan langsung"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブカウント"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लाइव्ह मोजणी"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contagem ao vivo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Живой счёт"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canlı sayaç"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لائیو گنتی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时计数"
+          }
+        }
+      }
+    },
     "Log a dry day": {
       "localizations": {
         "ar": {
@@ -7096,6 +8158,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "已记录"
+          }
+        }
+      }
+    },
+    "Logging": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التسجيل"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "লগিং"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eintragen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisie"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लॉगिंग"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencatatan"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "記録"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नोंद"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Записи"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kayıt"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اندراج"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "记录"
           }
         }
       }
@@ -8156,6 +9306,94 @@
         }
       }
     },
+    "Not logged yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُسجَّل بعد"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এখনও লগ করা হয়নি"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch nicht eingetragen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún sin registrar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore noté"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अभी लॉग नहीं किया"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum dicatat"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ記録なし"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अजून नोंद नाही"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não registrado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ещё не записано"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz kaydedilmedi"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی درج نہیں کیا"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未记录"
+          }
+        }
+      }
+    },
     "Note": {
       "localizations": {
         "ar": {
@@ -8240,6 +9478,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "备注"
+          }
+        }
+      }
+    },
+    "Notes you already wrote are kept.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبقى الملاحظات التي كتبتها."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আগে লেখা নোট থেকে যাবে।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereits geschriebene Notizen bleiben erhalten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las notas que ya escribiste se conservan."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les notes déjà écrites sont conservées."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पहले लिखे नोट्स बने रहेंगे।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catatan yang sudah ditulis tetap disimpan."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書いたメモは残ります。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आधी लिहिलेल्या नोंदी राहतील."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As notas que você já escreveu são mantidas."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уже написанные заметки сохранятся."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önceden yazdığınız notlar korunur."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پہلے لکھے نوٹس محفوظ رہیں گے۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已写的备注会保留。"
           }
         }
       }
@@ -9296,6 +10622,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "时段"
+          }
+        }
+      }
+    },
+    "Pop up with reminder": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الظهور مع التذكير"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "রিমাইন্ডারের সাথে দেখান"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit der Erinnerung zeigen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparecer con el recordatorio"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaître avec le rappel"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिमाइंडर के साथ दिखाएँ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muncul bersama pengingat"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リマインダーと一緒に表示"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्मरणपत्रासोबत दाखवा"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparecer com o lembrete"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вместе с напоминанием"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatırlatıcıyla birlikte göster"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یاد دہانی کے ساتھ دکھائیں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "随提醒弹出"
           }
         }
       }
@@ -11236,6 +12650,94 @@
         }
       }
     },
+    "Show on Lock Screen": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العرض على شاشة القفل"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "লক স্ক্রিনে দেখান"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf Sperrbildschirm zeigen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar en la pantalla bloqueada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher sur l’écran verrouillé"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लॉक स्क्रीन पर दिखाएँ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan di Layar Terkunci"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ロック画面に表示"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लॉक स्क्रीनवर दाखवा"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar na tela bloqueada"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На экране блокировки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kilit Ekranı’nda göster"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لاک اسکرین پر دکھائیں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在锁定屏幕上显示"
+          }
+        }
+      }
+    },
     "Show totals": {
       "localizations": {
         "ar": {
@@ -11588,6 +13090,94 @@
         }
       }
     },
+    "Stop live tally": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيقاف العدّ المباشر"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "লাইভ গণনা বন্ধ করুন"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Zähler beenden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener recuento en vivo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter le compteur en direct"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लाइव गिनती बंद करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hentikan hitungan langsung"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブカウントを終了"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लाइव्ह मोजणी थांबवा"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parar contagem ao vivo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Остановить живой счёт"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canlı sayacı durdur"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لائیو گنتی بند کریں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止实时计数"
+          }
+        }
+      }
+    },
     "System setting": {
       "localizations": {
         "ar": {
@@ -11851,6 +13441,15 @@
           }
         }
       }
+    },
+    "Tally change": {
+      "shouldTranslate": false
+    },
+    "Tally day": {
+      "shouldTranslate": false
+    },
+    "Tally drink": {
+      "shouldTranslate": false
     },
     "The day will show as not logged.": {
       "localizations": {
@@ -12468,94 +14067,6 @@
         }
       }
     },
-    "Tide": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "المد"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "জোয়ার"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gezeiten"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Marea"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Marée"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ज्वार"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pasang"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "潮"
-          }
-        },
-        "mr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "भरती"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Maré"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Прилив"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gelgit"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "جوار"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "潮汐"
-          }
-        }
-      }
-    },
     "Time": {
       "localizations": {
         "ar": {
@@ -12820,90 +14331,178 @@
         }
       }
     },
-    "Tracked privately with Pourless": {
+    "Track drink types": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تُتبَّع بخصوصية مع Pourless"
+            "value": "تتبّع أنواع المشروبات"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pourless-এ ব্যক্তিগতভাবে ট্র্যাক করা"
+            "value": "পানীয়ের ধরন ট্র্যাক করুন"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privat erfasst mit Pourless"
+            "value": "Getränkearten erfassen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registrado en privado con Pourless"
+            "value": "Registrar tipos de bebida"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suivi en toute discrétion avec Pourless"
+            "value": "Suivre les types de boissons"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pourless के साथ निजी रूप से ट्रैक किया गया"
+            "value": "ड्रिंक के प्रकार ट्रैक करें"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dicatat secara privat dengan Pourless"
+            "value": "Catat jenis minuman"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pourlessでプライベートに記録"
+            "value": "お酒の種類を記録"
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pourless सह खाजगीरीत्या नोंदवलेले"
+            "value": "पेयांचे प्रकार नोंदवा"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acompanhado com privacidade no Pourless"
+            "value": "Registrar tipos de bebida"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приватно отмечено в Pourless"
+            "value": "Учитывать виды напитков"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pourless ile gizlice takip edildi"
+            "value": "İçki türlerini takip et"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pourless کے ساتھ نجی طور پر ٹریک کیا گیا"
+            "value": "ڈرنک کی اقسام ٹریک کریں"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用 Pourless 私密记录"
+            "value": "记录酒的种类"
+          }
+        }
+      }
+    },
+    "Turn on the daily reminder first. The live tally pops up with it.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فعّل التذكير اليومي أولًا. يظهر العدّ المباشر معه."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আগে দৈনিক রিমাইন্ডার চালু করুন। লাইভ গণনা এর সাথে দেখা যায়।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schalte zuerst die tägliche Erinnerung ein. Der Live-Zähler erscheint mit ihr."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa primero el recordatorio diario. El recuento en vivo aparece con él."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activez d’abord le rappel quotidien. Le compteur en direct apparaît avec lui."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पहले रोज़ाना रिमाइंडर चालू करें। लाइव गिनती उसके साथ दिखाई देती है।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktifkan pengingat harian terlebih dahulu. Hitungan langsung muncul bersamanya."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先に毎日のリマインダーをオンにしてください。ライブカウントはリマインダーと一緒に表示されます。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आधी दैनिक स्मरणपत्र सुरू करा. लाइव्ह मोजणी त्यासोबत दिसते."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ative primeiro o lembrete diário. A contagem ao vivo aparece com ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала включите ежедневное напоминание. Живой счёт появляется вместе с ним."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önce günlük hatırlatıcıyı açın. Canlı sayaç onunla birlikte açılır."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پہلے روزانہ یاد دہانی آن کریں۔ لائیو گنتی اس کے ساتھ ظاہر ہوتی ہے۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先打开每日提醒。实时计数会随提醒弹出。"
           }
         }
       }
@@ -13436,6 +15035,94 @@
         }
       }
     },
+    "When your reminder arrives, a live tally opens in the Dynamic Island and stays on the Lock Screen, so you can add drinks without opening the app.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عند وصول التذكير، يُفتح العدّ المباشر في Dynamic Island ويبقى على شاشة القفل، لتضيف المشروبات دون فتح التطبيق."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "রিমাইন্ডার এলে Dynamic Island-এ লাইভ গণনা খোলে এবং লক স্ক্রিনে থেকে যায়, তাই অ্যাপ না খুলেই পানীয় যোগ করতে পারেন।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn deine Erinnerung kommt, öffnet sich ein Live-Zähler in der Dynamic Island und bleibt auf dem Sperrbildschirm, damit du Getränke hinzufügen kannst, ohne die App zu öffnen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando llega tu recordatorio, se abre un recuento en vivo en la Dynamic Island que se queda en la pantalla bloqueada, para que añadas bebidas sin abrir la app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand votre rappel arrive, un compteur en direct s’ouvre dans la Dynamic Island et reste sur l’écran verrouillé, pour ajouter des verres sans ouvrir l’app."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिमाइंडर आने पर Dynamic Island में लाइव गिनती खुलती है और लॉक स्क्रीन पर बनी रहती है, ताकि आप ऐप खोले बिना ड्रिंक जोड़ सकें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saat pengingat tiba, hitungan langsung terbuka di Dynamic Island dan tetap di Layar Terkunci, jadi Anda bisa menambahkan minuman tanpa membuka app."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リマインダーが届くと、Dynamic Islandにライブカウントが開き、ロック画面に残ります。アプリを開かずに追加できます。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्मरणपत्र आल्यावर Dynamic Island मध्ये लाइव्ह मोजणी उघडते आणि लॉक स्क्रीनवर राहते, त्यामुळे ॲप न उघडता पेये जोडता येतात."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando o lembrete chega, uma contagem ao vivo abre na Dynamic Island e fica na tela bloqueada, para você adicionar bebidas sem abrir o app."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Когда приходит напоминание, живой счёт открывается в Dynamic Island и остаётся на экране блокировки, чтобы вы могли добавлять напитки, не открывая приложение."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatırlatıcınız geldiğinde Dynamic Island’da canlı sayaç açılır ve Kilit Ekranı’nda kalır; böylece uygulamayı açmadan içki ekleyebilirsiniz."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یاد دہانی آنے پر Dynamic Island میں لائیو گنتی کھلتی ہے اور لاک اسکرین پر رہتی ہے، تاکہ آپ ایپ کھولے بغیر ڈرنکس شامل کر سکیں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒到来时，实时计数会在灵动岛中打开并留在锁定屏幕上，无需打开 App 就能添加饮酒记录。"
+          }
+        }
+      }
+    },
     "Wine": {
       "localizations": {
         "ar": {
@@ -13520,6 +15207,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "葡萄酒"
+          }
+        }
+      }
+    },
+    "Write notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كتابة ملاحظات"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "নোট লিখুন"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notizen schreiben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir notas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire des notes"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नोट्स लिखें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tulis catatan"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メモを書く"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नोंदी लिहा"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escrever notas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Писать заметки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not yaz"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوٹس لکھیں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写备注"
           }
         }
       }
@@ -13696,6 +15471,182 @@
           "stringUnit": {
             "state": "translated",
             "value": "昨天还没记录"
+          }
+        }
+      }
+    },
+    "You can change these later in Settings.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمكنك تغييرها لاحقًا من الإعدادات."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "পরে সেটিংসে এগুলো বদলাতে পারবেন।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst das später in den Einstellungen ändern."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes cambiarlo después en Ajustes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pourrez les modifier plus tard dans Réglages."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आप इन्हें बाद में सेटिंग्स में बदल सकते हैं।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda bisa mengubahnya nanti di Pengaturan."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あとで設定から変更できます。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही हे नंतर सेटिंग्जमध्ये बदलू शकता."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mudar isso depois em Ajustes."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это можно изменить позже в настройках."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bunları daha sonra Ayarlar’dan değiştirebilirsiniz."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ انہیں بعد میں سیٹنگز میں بدل سکتے ہیں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以后可以在设置中更改。"
+          }
+        }
+      }
+    },
+    "You only count how many drinks you had. If you turn types back on, those drinks show as “Other”.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحسب عدد المشروبات فقط. إذا أعدت تشغيل الأنواع، فستظهر هذه المشروبات ضمن «أخرى»."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি শুধু কত পানীয় হলো তা গোনেন। ধরন আবার চালু করলে সেগুলো “অন্যান্য” হিসেবে দেখাবে।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du zählst nur, wie viele Getränke es waren. Schaltest du die Arten wieder ein, erscheinen diese Getränke als „Andere“."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo cuentas cuántas bebidas tomaste. Si vuelves a activar los tipos, esas bebidas aparecerán como «Otra»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous comptez seulement le nombre de verres. Si vous réactivez les types, ces verres apparaîtront dans « Autre »."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आप सिर्फ़ गिनते हैं कि कितनी ड्रिंक्स लीं। प्रकार फिर से चालू करने पर ये ड्रिंक्स “अन्य” में दिखेंगी।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda hanya menghitung jumlah minuman. Jika jenis diaktifkan lagi, minuman itu tampil sebagai “Lainnya”."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "飲んだ杯数だけを数えます。種類をオンに戻すと、それらは「その他」として表示されます。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही फक्त किती पेये घेतली ते मोजता. प्रकार पुन्हा सुरू केल्यास ही पेये “इतर” म्हणून दिसतील."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você conta só quantas bebidas tomou. Se reativar os tipos, essas bebidas aparecem como “Outra”."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вы считаете только количество напитков. Если снова включить виды, эти напитки будут в категории «Другое»."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yalnızca kaç içki içtiğinizi sayarsınız. Türleri yeniden açarsanız bu içkiler “Diğer” olarak görünür."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ صرف یہ گنتے ہیں کہ کتنے ڈرنکس لیے۔ اقسام دوبارہ آن کرنے پر یہ ڈرنکس “دیگر” میں دکھیں گے۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只记录喝了几杯。若重新开启种类，这些会显示为“其他”。"
           }
         }
       }

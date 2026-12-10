@@ -54,6 +54,21 @@ struct DayEntry: Codable, Equatable, Sendable {
         set { counts[type.rawValue] = newValue > 0 ? newValue : nil }
     }
 
+    /// Sets the number of drinks without choosing a type, for people who only count.
+    /// New drinks go to `.other`; when lowering, `.other` goes first, so types already noted survive.
+    mutating func setTotal(_ newTotal: Int) {
+        var change = max(newTotal, 0) - total
+        if change > 0 {
+            self[.other] += change
+            return
+        }
+        for type in DrinkType.allCases.reversed() where change < 0 {
+            let removed = min(self[type], -change)
+            self[type] -= removed
+            change += removed
+        }
+    }
+
     /// "🍺 2 · 🍷 1"
     var breakdown: String {
         DrinkType.allCases

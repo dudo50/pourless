@@ -48,6 +48,15 @@ final class LogStore {
         set(entry, for: day)
     }
 
+    /// Marks a day dry unless drinks are already logged for it, so a late tap on a
+    /// reminder or shortcut can never wipe what was counted. Returns false if it left the day alone.
+    @discardableResult
+    func markDryIfNoDrinks(_ day: DayKey) -> Bool {
+        if let entry = entries[day], !entry.isDry { return false }
+        markDry(day)
+        return true
+    }
+
     func addDrink(_ type: DrinkType, on day: DayKey) {
         var entry = entries[day] ?? DayEntry()
         entry[type] += 1

@@ -60,7 +60,8 @@ enum QuickActions {
 
     static func install() {
         let store = LogStore.shared
-        let type = AppSettings.shared.quickAddType
+        let settings = AppSettings.shared
+        let type = settings.quickAddType
         let todayTotal = store.entry(.today)?.total ?? 0
         UIApplication.shared.shortcutItems = [
             UIApplicationShortcutItem(
@@ -71,7 +72,7 @@ enum QuickActions {
             ),
             UIApplicationShortcutItem(
                 type: tally,
-                localizedTitle: String(localized: "Tally +1 \(type.emoji)"),
+                localizedTitle: settings.trackDrinkTypes ? String(localized: "Tally +1 \(type.emoji)") : String(localized: "Add a drink"),
                 localizedSubtitle: String(localized: "Today so far: \(todayTotal)"),
                 icon: UIApplicationShortcutIcon(systemImageName: "plus.circle.fill")
             ),
@@ -90,15 +91,27 @@ enum QuickActions {
         let today = DayKey.today
         switch item.type {
         case dryToday:
-            store.markDry(today)
             router.tab = .today
-            router.showToast(String(localized: "Dry day logged 💧"))
+            if store.markDryIfNoDrinks(today) {
+                router.showToast(String(localized: "Dry day logged 💧"))
+            } else {
+                // Drinks are already logged today: show them rather than wipe them.
+                router.open(today)
+            }
         case tally:
-            let type = AppSettings.shared.quickAddType
-            store.addDrink(type, on: today)
+            let settings = AppSettings.shared
             router.tab = .today
-            let total = store.entry(today)?.total ?? 0
-            router.showToast(String(localized: "\(type.emoji) added · today: \(total)"))
+            if settings.trackDrinkTypes {
+                let type = settings.quickAddType
+                store.addDrink(type, on: today)
+                let total = store.entry(today)?.total ?? 0
+                router.showToast(String(localized: "\(type.emoji) added · today: \(total)"))
+            } else {
+                var entry = store.entry(today) ?? DayEntry()
+                entry.setTotal(entry.total + 1)
+                store.set(entry, for: today)
+                router.showToast(String(localized: "Drink added · today: \(entry.total)"))
+            }
         case openToday:
             router.open(today)
         default:
@@ -113,5 +126,6 @@ enum AppServices {
         AppRouter.shared.refreshToday()
         ReminderScheduler.shared.reschedule()
         QuickActions.install()
+        LiveTally.shared.sync()
     }
 }

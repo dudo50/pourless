@@ -65,7 +65,11 @@ private struct TodayCard: View {
                             Text("Nice. Your streak thanks you.").font(.subheadline).foregroundStyle(.secondary)
                         } else {
                             Text("\(entry.total) drinks").font(.title3.bold())
-                            Text(verbatim: entry.breakdown).font(.subheadline).foregroundStyle(.secondary)
+                            if settings.trackDrinkTypes {
+                                Text(verbatim: entry.breakdown).font(.subheadline).foregroundStyle(.secondary)
+                            } else {
+                                Text(settings.scale.level(entry.total).name).font(.subheadline).foregroundStyle(.secondary)
+                            }
                         }
                     }
                     Spacer(minLength: 0)
@@ -102,22 +106,37 @@ private struct TodayCard: View {
                 Text("Quick tally")
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(.secondary)
-                HStack(spacing: 8) {
-                    ForEach(DrinkType.allCases) { type in
-                        Button {
-                            store.addDrink(type, on: day)
-                        } label: {
-                            VStack(spacing: 2) {
-                                Text(verbatim: type.emoji).font(.title2)
-                                Text(verbatim: "+1").font(.caption2.weight(.bold)).foregroundStyle(.secondary)
+                if settings.trackDrinkTypes {
+                    HStack(spacing: 8) {
+                        ForEach(DrinkType.allCases) { type in
+                            Button {
+                                store.addDrink(type, on: day)
+                            } label: {
+                                VStack(spacing: 2) {
+                                    Text(verbatim: type.emoji).font(.title2)
+                                    Text(verbatim: "+1").font(.caption2.weight(.bold)).foregroundStyle(.secondary)
+                                }
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 8)
+                                .background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                             }
-                            .frame(maxWidth: .infinity)
-                            .padding(.vertical, 8)
-                            .background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            .buttonStyle(.plain)
+                            .accessibilityLabel(Text("Add one: \(Text(type.name))"))
                         }
-                        .buttonStyle(.plain)
-                        .accessibilityLabel(Text("Add one: \(Text(type.name))"))
                     }
+                } else {
+                    Button {
+                        var entry = store.entry(day) ?? DayEntry()
+                        entry.setTotal(entry.total + 1)
+                        store.set(entry, for: day)
+                    } label: {
+                        Label("Add a drink", systemImage: "plus")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 14)
+                            .background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    }
+                    .buttonStyle(.plain)
                 }
             }
         }

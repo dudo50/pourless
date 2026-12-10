@@ -17,9 +17,9 @@ struct RecapCard: View {
     let dark: Bool
     let showStats: Bool
 
-    private var ink: Color { dark ? .white : Color(hex: 0x15242A) }
+    private var ink: Color { dark ? .white : Color(hex: Brand.ink) }
     private var muted: Color { ink.opacity(0.6) }
-    private var accent: Color { dark ? Color(hex: 0x6FD3C6) : Color(hex: 0x1F7A80) }
+    private var accent: Color { dark ? Color(hex: 0x8CC5A8) : Color(hex: Brand.forest) }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 18) {
@@ -54,9 +54,7 @@ struct RecapCard: View {
             }
             HStack {
                 Spacer()
-                Text("Tracked privately with Pourless")
-                    .font(.system(size: 10, weight: .medium, design: .rounded))
-                    .foregroundStyle(muted)
+                Wordmark(size: 14, color: accent)
             }
         }
         .padding(24)
@@ -69,7 +67,6 @@ struct RecapCard: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Wordmark(size: 14, color: accent)
             switch period {
             case .month(let month):
                 Text(verbatim: Fmt.monthTitle(month))
@@ -158,7 +155,7 @@ struct RecapCard: View {
 
     private var background: some View {
         LinearGradient(
-            colors: dark ? [Color(hex: 0x0E1B1F), Color(hex: 0x15292E)] : [Color(hex: 0xFBF8F2), Color(hex: 0xEDE7DC)],
+            colors: dark ? [Color(hex: 0x0E1612), Color(hex: 0x1A2A22)] : [Color(hex: 0xF6F7F2), Color(hex: 0xE6EBE1)],
             startPoint: .topLeading,
             endPoint: .bottomTrailing
         )

@@ -49,26 +49,39 @@ final class ReminderScheduler {
         }
     }
 
-    /// Rebuilds pending reminders from the current settings and journal. Call on the main thread.
-    func reschedule() {
+    /// The coming reminder times, one per day, leaving out days already logged
+    /// when the user asked for that. Empty while the reminder is off. The live
+    /// tally pops up at these times too.
+    func upcomingSlots(limit: Int? = nil) -> [(day: DayKey, date: Date)] {
         let settings = AppSettings.shared
-        let enabled = settings.reminderEnabled
+        guard settings.reminderEnabled else { return [] }
         let minutes = settings.reminderMinutes
-        let skipLogged = settings.reminderSkipLogged
-        let logged = Set(LogStore.shared.entries.keys)
-
-        center.removeAllPendingNotificationRequests()
-        guard enabled else { return }
-
+        let skipped: Set<DayKey> = settings.reminderSkipLogged ? Set(LogStore.shared.entries.keys) : []
         let calendar = Calendar.gregorianLocal
         let now = Date()
         let today = DayKey.today
+        var slots: [(day: DayKey, date: Date)] = []
         for offset in 0..<horizon {
             let day = today.adding(days: offset)
-            if skipLogged && logged.contains(day) { continue }
+            if skipped.contains(day) { continue }
             let components = DateComponents(year: day.year, month: day.month, day: day.day, hour: minutes / 60, minute: minutes % 60)
-            guard let fireDate = calendar.date(from: components), fireDate > now else { continue }
+            guard let date = calendar.date(from: components), date > now else { continue }
+            slots.append((day, date))
+            if let limit, slots.count >= limit { break }
+        }
+        return slots
+    }
 
+    /// Rebuilds pending reminders from the current settings and journal. Call on the main thread.
+    func reschedule() {
+        let logged = Set(LogStore.shared.entries.keys)
+        center.removeAllPendingNotificationRequests()
+        // A reminder for a day that has since been logged is no longer useful.
+        center.removeDeliveredNotifications(withIdentifiers: logged.map { idPrefix + $0.string })
+
+        let calendar = Calendar.gregorianLocal
+        for (day, date) in upcomingSlots() {
+            let components = calendar.dateComponents([.year, .month, .day, .hour, .minute], from: date)
             let content = UNMutableNotificationContent()
             content.title = String(localized: "How was today?")
             content.body = Self.message(for: day)

@@ -10,6 +10,13 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+      # The live tally's reminder pop-up needs the iOS 26 SDK. Older Xcodes still
+      # build the app, without that code, so this only picks the newest release.
+      - name: Select the newest Xcode
+        run: |
+          xcode=$(ls -d /Applications/Xcode_*.app | grep -v -i beta | sort -V | tail -1)
+          echo "Using $xcode"
+          sudo xcode-select -s "$xcode"
       - name: Show Xcode version
         run: xcodebuild -version
       - name: Build for iOS Simulator

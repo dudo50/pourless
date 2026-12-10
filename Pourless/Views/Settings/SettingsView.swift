@@ -5,6 +5,7 @@ import UserNotifications
 struct SettingsView: View {
     @Environment(AppSettings.self) private var settings
     @Environment(LogStore.self) private var store
+    @Environment(AppRouter.self) private var router
     @Environment(\.openURL) private var openURL
 
     @State private var authorization: UNAuthorizationStatus = .notDetermined
@@ -21,6 +22,32 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 reminderSection
+                liveTallySection
+
+                Section {
+                    Toggle("Track drink types", isOn: $settings.trackDrinkTypes)
+                    if settings.trackDrinkTypes {
+                        Picker("Quick tally drink", selection: $settings.quickAddType) {
+                            ForEach(DrinkType.allCases) { type in
+                                Text("\(type.emoji) \(Text(type.name))").tag(type)
+                            }
+                        }
+                    }
+                    Toggle("Write notes", isOn: $settings.showNotes)
+                } header: {
+                    Text("Logging")
+                } footer: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        if settings.trackDrinkTypes {
+                            Text("The quick tally drink is added when you choose “Tally +1” after long-pressing the app icon.")
+                        } else {
+                            Text("You only count how many drinks you had. If you turn types back on, those drinks show as “Other”.")
+                        }
+                        if !settings.showNotes {
+                            Text("Notes you already wrote are kept.")
+                        }
+                    }
+                }
 
                 Section {
                     Stepper(value: $settings.weeklyLimit, in: 0...70) {
@@ -51,21 +78,20 @@ struct SettingsView: View {
                     Stepper(value: $settings.moderateMax, in: (settings.lightMax + 1)...20) {
                         levelLabel(.moderate)
                     }
-                    levelLabel(.heavy)
+                    // Heavy starts one above the moderate maximum, so this moves the same line from the other side.
+                    Stepper(value: Binding(
+                        get: { settings.moderateMax + 1 },
+                        set: { settings.moderateMax = $0 - 1 }
+                    ), in: (settings.lightMax + 2)...21) {
+                        levelLabel(.heavy)
+                    }
                     Picker("Week starts on", selection: $settings.weekStart) {
                         Text("System setting").tag(0)
                         Text(verbatim: Calendar.gregorianLocal.standaloneWeekdaySymbols[1]).tag(2)
                         Text(verbatim: Calendar.gregorianLocal.standaloneWeekdaySymbols[0]).tag(1)
                     }
-                    Picker("Quick tally drink", selection: $settings.quickAddType) {
-                        ForEach(DrinkType.allCases) { type in
-                            Text("\(type.emoji) \(Text(type.name))").tag(type)
-                        }
-                    }
                 } header: {
                     Text("Calendar")
-                } footer: {
-                    Text("The quick tally drink is added when you choose “Tally +1” after long-pressing the app icon.")
                 }
 
                 Section {
@@ -120,7 +146,12 @@ struct SettingsView: View {
                 contentType: .json,
                 defaultFilename: "pourless-backup-\(DayKey.today.string)"
             ) { result in
-                if case .failure(let error) = result { alert = error.localizedDescription }
+                switch result {
+                case .success:
+                    router.showToast(String(localized: "Backup saved"))
+                case .failure(let error):
+                    alert = error.localizedDescription
+                }
             }
             .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { result in
                 switch result {
@@ -144,6 +175,40 @@ struct SettingsView: View {
             }
             .alert(Text(verbatim: alert ?? ""), isPresented: Binding(get: { alert != nil }, set: { if !$0 { alert = nil } })) {
                 Button("OK", role: .cancel) {}
+            }
+        }
+    }
+
+    /// From iOS 26 the tally pops up with the reminder, so it needs the reminder on.
+    private var liveTallySection: some View {
+        let popsUp = LiveTally.popsUpWithReminder
+        return Section {
+            Toggle(isOn: Binding(
+                get: { settings.liveTally },
+                set: { on in
+                    if !on {
+                        Task { await LiveTally.shared.turnOff() }
+                    } else if !LiveTally.shared.turnOn() {
+                        router.showToast(String(localized: "Live Activities are turned off for Pourless in iOS Settings."))
+                    }
+                }
+            )) {
+                if popsUp {
+                    Text("Pop up with reminder")
+                } else {
+                    Text("Show on Lock Screen")
+                }
+            }
+            .disabled(popsUp && !settings.reminderEnabled)
+        } header: {
+            Text("Live tally")
+        } footer: {
+            if !popsUp {
+                Text("Add drinks from the Lock Screen or a paired Apple Watch, without opening the app.")
+            } else if settings.reminderEnabled {
+                Text("When your reminder arrives, a live tally opens in the Dynamic Island and stays on the Lock Screen, so you can add drinks without opening the app.")
+            } else {
+                Text("Turn on the daily reminder first. The live tally pops up with it.")
             }
         }
     }

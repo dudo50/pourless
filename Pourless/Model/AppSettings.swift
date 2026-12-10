@@ -26,6 +26,12 @@ final class AppSettings {
     /// 0 = system default, 1 = Sunday, 2 = Monday.
     var weekStart: Int { didSet { save(weekStart, .weekStart) } }
     var quickAddType: DrinkType { didSet { save(quickAddType.rawValue, .quickAddType); if ready { QuickActions.install() } } }
+    /// Off: only the number of drinks is counted, with no beer, wine, spirits and so on.
+    var trackDrinkTypes: Bool { didSet { save(trackDrinkTypes, .trackDrinkTypes); if ready { AppServices.refresh() } } }
+    /// Off: the note field is hidden when logging a day. Notes already written are kept.
+    var showNotes: Bool { didSet { save(showNotes, .showNotes) } }
+    /// On: today's tally is kept on the Lock Screen and in the Dynamic Island.
+    var liveTally: Bool { didSet { save(liveTally, .liveTally) } }
 
     /// Drinks per week; 0 turns the goal off.
     var weeklyLimit: Int { didSet { save(weeklyLimit, .weeklyLimit) } }
@@ -46,11 +52,14 @@ final class AppSettings {
             Key.reminderEnabled.rawValue: false,
             Key.reminderMinutes.rawValue: 21 * 60,
             Key.reminderSkipLogged.rawValue: true,
-            Key.palette.rawValue: Palette.tide.rawValue,
+            Key.palette.rawValue: Palette.grove.rawValue,
             Key.lightMax.rawValue: 2,
             Key.moderateMax.rawValue: 4,
             Key.weekStart.rawValue: 0,
             Key.quickAddType.rawValue: DrinkType.beer.rawValue,
+            Key.trackDrinkTypes.rawValue: true,
+            Key.showNotes.rawValue: true,
+            Key.liveTally.rawValue: false,
             Key.weeklyLimit.rawValue: 0,
             Key.dryDaysGoal.rawValue: 0,
             Key.allowDeviceBackup.rawValue: false,
@@ -59,11 +68,14 @@ final class AppSettings {
         reminderEnabled = defaults.bool(forKey: Key.reminderEnabled.rawValue)
         reminderMinutes = defaults.integer(forKey: Key.reminderMinutes.rawValue)
         reminderSkipLogged = defaults.bool(forKey: Key.reminderSkipLogged.rawValue)
-        palette = Palette(rawValue: defaults.string(forKey: Key.palette.rawValue) ?? "") ?? .tide
+        palette = Palette(rawValue: defaults.string(forKey: Key.palette.rawValue) ?? "") ?? .grove
         lightMax = max(1, defaults.integer(forKey: Key.lightMax.rawValue))
         moderateMax = defaults.integer(forKey: Key.moderateMax.rawValue)
         weekStart = defaults.integer(forKey: Key.weekStart.rawValue)
         quickAddType = DrinkType(rawValue: defaults.string(forKey: Key.quickAddType.rawValue) ?? "") ?? .beer
+        trackDrinkTypes = defaults.bool(forKey: Key.trackDrinkTypes.rawValue)
+        showNotes = defaults.bool(forKey: Key.showNotes.rawValue)
+        liveTally = defaults.bool(forKey: Key.liveTally.rawValue)
         weeklyLimit = defaults.integer(forKey: Key.weeklyLimit.rawValue)
         dryDaysGoal = defaults.integer(forKey: Key.dryDaysGoal.rawValue)
         allowDeviceBackup = defaults.bool(forKey: Key.allowDeviceBackup.rawValue)
@@ -95,12 +107,13 @@ final class AppSettings {
 
     private func remindersChanged() {
         guard ready else { return }
-        ReminderScheduler.shared.reschedule()
+        // The live tally pops up with the reminder, so it follows these settings too.
+        AppServices.refresh()
     }
 
     private enum Key: String {
         case reminderEnabled, reminderMinutes, reminderSkipLogged
-        case palette, lightMax, moderateMax, weekStart, quickAddType
+        case palette, lightMax, moderateMax, weekStart, quickAddType, trackDrinkTypes, showNotes, liveTally
         case weeklyLimit, dryDaysGoal, allowDeviceBackup, hasOnboarded
     }
 }
