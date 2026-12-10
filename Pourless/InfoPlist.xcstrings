@@ -1,0 +1,104 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "shouldTranslate": false
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ Pourless صور الملخص التي تنشئها في مكتبة الصور."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার তৈরি সারাংশ ছবি Pourless আপনার ফটো লাইব্রেরিতে সেভ করে।"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless sichert die von dir erstellten Rückblick-Bilder in deiner Fotomediathek."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless saves the recap images you create to your photo library."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless guarda en tu fototeca las imágenes de resumen que creas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless enregistre dans votre photothèque les images récapitulatives que vous créez."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless आपकी बनाई सारांश इमेज को आपकी फ़ोटो लाइब्रेरी में सहेजता है।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless menyimpan gambar ringkasan yang kamu buat ke perpustakaan foto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourlessは作成したまとめ画像を写真ライブラリに保存します。"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही तयार केलेल्या सारांश प्रतिमा Pourless तुमच्या फोटो लायब्ररीत जतन करते."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pourless salva na sua fototeca as imagens de resumo que você cria."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless сохраняет созданные вами картинки-итоги в медиатеку."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless, oluşturduğunuz özet görsellerini fotoğraf arşivinize kaydeder."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless آپ کی بنائی ہوئی خلاصہ تصاویر آپ کی فوٹو لائبریری میں محفوظ کرتا ہے۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourless 会将你创建的回顾图片存储到照片图库。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
