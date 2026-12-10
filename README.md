@@ -24,15 +24,18 @@
 
 - **One-tap logging.** Mark today as a dry day, or count beer, wine, spirits, cocktails and other drinks with simple steppers. Add a note if you like.
 - **Log your way.** Count drink types, or only how many drinks you had. Turn the note field off if you don't use it. The welcome screen asks, and Settings can change it later.
-- **Quick tally.** Tap +1 for a drink type while you're out, straight from the Today screen.
-- **Live tally.** On iOS 26 and later it pops up with your daily reminder: the tally opens in the Dynamic Island with − and + buttons, then stays on the Lock Screen, so you can add a drink without opening the app. The rest of the day it isn't there, and it never sits in the Dynamic Island. On iOS 18 to 25, where apps can't schedule a Live Activity, it stays on the Lock Screen while it's switched on. It also shows in the Smart Stack of a paired Apple Watch (watchOS 11). iPhones without a Dynamic Island get the Lock Screen and Notification Center view.
+- **Quick tally.** Tap +1 for a drink type while you're out, straight from the Today screen. If you only count, it's a single **Add a drink** button.
+- **Live tally.** A count of the day's drinks with − and + buttons, so you can add a drink without opening the app. Turn it on in Settings under **Live tally**.
+  - On iOS 26 and later it pops up with your daily reminder: it opens in the Dynamic Island, then stays on the Lock Screen. It isn't there before the reminder, and the Dynamic Island stays empty once the pop-up closes. Press and hold the island to open the tally again. The ✕ on the Lock Screen closes it for the day.
+  - On iOS 18 to 25, where apps can't schedule a Live Activity, it stays on the Lock Screen while it's switched on.
+  - It also shows in the Smart Stack of a paired Apple Watch (watchOS 11). iPhones without a Dynamic Island show it on the Lock Screen and in Notification Center.
 - **Colour calendar.** Every day becomes a dot coloured by how much you drank. Switch between month and year view, and swipe between months.
 - **Your own scale.** You decide how many drinks count as light, moderate or heavy. Pick from three palettes: Grove, Dusk and Ember.
 - **Streaks and milestones.** See your current dry streak, your best streak and a ring that counts down to the next milestone.
 - **Insights.** Dry-day rate, total drinks, weekly average, average on drinking days, your biggest day, the mix of light, moderate and heavy days, a weekday pattern and a per-drink-type breakdown. View 7 days, 30 days, 12 months or all time.
 - **Goals.** Set an optional weekly drink limit and a dry-days-per-week target.
 - **Share as image.** Tap **Share image** under the calendar to render a month or a whole year as a picture, in light or dark style, then share it or save it to Photos. The image is made on the device.
-- **Daily reminder.** A local notification at a time you choose. It can skip days you've already logged. Long-press the reminder to log a dry day without opening the app.
+- **Daily reminder.** A local notification at a time you choose. It can skip days you've already logged. Long-press the reminder to log a dry day without opening the app. On iOS 26 and later the live tally can pop up with it.
 - **Home Screen quick actions.** Long-press the app icon to log a dry day, add a drink, or open today's entry.
 - **Backups you control.** Export and import your journal as a JSON file. You also choose whether it's included in iPhone backups (off by default).
 - **15 languages.** English, Chinese (Simplified), Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Marathi and Turkish. Right-to-left layouts are supported.
@@ -54,7 +57,7 @@ See [PRIVACY.md](PRIVACY.md).
 ## Requirements
 
 - iOS 18 or later (iPhone XS and newer)
-- Xcode 16 or later to build
+- Xcode 26 or later to build (the live tally's reminder pop-up needs the iOS 26 SDK)
 
 ## Build and run
 
@@ -81,6 +84,7 @@ Debug builds accept a few launch arguments, which are handy for screenshots and 
 | `-year` | Opens the calendar in year view |
 | `-open 2026-12-09` | Opens the log sheet for a day |
 | `-export` | Opens the share-image sheet |
+| `-reminder-in 2` | Turns on the daily reminder and sets it 2 minutes from now, to try the live tally's pop-up |
 
 ## Project layout
 
@@ -90,6 +94,7 @@ Pourless/
   Model/          DayKey (date math), DayEntry, LogStore (JSON file), Insights (stats), AppSettings
   Services/       ReminderScheduler (local notifications), AppRouter, QuickActions, LiveTally
   Views/          Today, Calendar, Insights, Export (recap image), Settings, shared components
+  Resources/      A silent sound for the live tally's pop-up, since the reminder already plays one
   Localizable.xcstrings   All UI text in 15 languages (String Catalog)
 PourlessWidgets/  Widget extension that draws the live tally (Lock Screen, Dynamic Island, Apple Watch)
 Shared/           Live tally attributes and button intents, used by the app and the extension
