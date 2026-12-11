@@ -115,6 +115,7 @@ struct ExportView: View {
                         .multilineTextAlignment(.center)
                 }
                 .padding(16)
+                .contentColumn(maxWidth: Layout.readableWidth)
             }
             .background(Theme.background)
             .navigationTitle("Share your progress")

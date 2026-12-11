@@ -9,6 +9,7 @@ struct CalendarScreen: View {
     @State private var showYear = Self.startInYearView
     @State private var month = DayKey.today.monthKey
     @State private var year = DayKey.today.year
+    @State private var width: CGFloat = 0
 
     private static var startInYearView: Bool {
         #if DEBUG
@@ -41,6 +42,8 @@ struct CalendarScreen: View {
                 }
                 .padding(.horizontal, 16)
                 .padding(.bottom, 28)
+                .contentColumn()
+                .readWidth($width)
             }
             .background(Theme.background)
             .navigationTitle("Calendar")
@@ -55,7 +58,7 @@ struct CalendarScreen: View {
     private var monthSection: some View {
         let today = router.today
         let stats = Insights.period(store.entries, from: month.first, to: min(month.last, today), scale: settings.scale)
-        return VStack(spacing: 16) {
+        return AdaptiveColumns {
             VStack(spacing: 14) {
                 PeriodHeader(
                     title: Fmt.monthTitle(month),
@@ -92,9 +95,8 @@ struct CalendarScreen: View {
                 )
             }
             .card(padding: 16)
-
+        } secondary: {
             shareButton
-
             summaryRow(stats)
         }
     }
@@ -115,7 +117,8 @@ struct CalendarScreen: View {
                     back: { withAnimation(.snappy) { year -= 1 } },
                     forward: { withAnimation(.snappy) { year += 1 } }
                 )
-                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 14), count: 3), spacing: 16) {
+                // 3 months a row on phones, 4 or 6 on wide screens such as iPhone Duo.
+                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 14), count: Layout.yearColumns(for: width)), spacing: 16) {
                     ForEach(1...12, id: \.self) { number in
                         let key = MonthKey(year: year, month: number)
                         Button {
@@ -147,6 +150,7 @@ struct CalendarScreen: View {
             .card(padding: 16)
 
             shareButton
+                .frame(maxWidth: Layout.readableWidth)
 
             summaryRow(stats)
         }
@@ -168,6 +172,7 @@ struct CalendarScreen: View {
             StatTile(title: "Drinks", value: stats.total.formatted())
             StatTile(title: "Logged", value: "\(stats.logged.formatted())/\(stats.dayCount.formatted())")
         }
+        .fixedSize(horizontal: false, vertical: true)
     }
 }
 

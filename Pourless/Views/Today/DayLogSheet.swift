@@ -87,6 +87,7 @@ struct DayLogSheet: View {
                     }
                 }
                 .padding(16)
+                .contentColumn(maxWidth: Layout.readableWidth)
             }
             .scrollDismissesKeyboard(.interactively)
             .background(Theme.background)

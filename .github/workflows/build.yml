@@ -24,3 +24,10 @@ jobs:
           xcodebuild -project Pourless.xcodeproj -scheme Pourless -configuration Debug \
             -destination 'generic/platform=iOS Simulator' \
             CODE_SIGNING_ALLOWED=NO build
+
+  translations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every string is translated with matching placeholders
+        run: python3 scripts/check-translations.py

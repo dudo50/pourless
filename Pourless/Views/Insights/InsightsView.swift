@@ -45,17 +45,21 @@ struct InsightsView: View {
                         }
                         .padding(.top, 40)
                     } else {
-                        tiles(stats, streak: streak)
-                        trendCard(start: start, today: today)
-                        dayMixCard(stats)
-                        weekdayCard(stats)
-                        if stats.total > 0 {
-                            typeCard(stats)
+                        AdaptiveColumns {
+                            tiles(stats, streak: streak)
+                            dayMixCard(stats)
+                            if stats.total > 0 {
+                                typeCard(stats)
+                            }
+                        } secondary: {
+                            trendCard(start: start, today: today)
+                            weekdayCard(stats)
                         }
                     }
                 }
                 .padding(.horizontal, 16)
                 .padding(.bottom, 28)
+                .contentColumn()
             }
             .background(Theme.background)
             .navigationTitle("Insights")

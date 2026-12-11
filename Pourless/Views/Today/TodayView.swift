@@ -11,18 +11,24 @@ struct TodayView: View {
         ScrollView {
             VStack(spacing: 16) {
                 header(today)
-                TodayCard(day: today)
-                if store.entry(yesterday) == nil {
-                    YesterdayCard(day: yesterday)
-                }
-                StreakCard(today: today)
-                RecentDaysCard(today: today)
-                if settings.weeklyLimit > 0 || settings.dryDaysGoal > 0 {
-                    GoalsCard(today: today)
+                // Two columns on a wide screen (iPhone Duo open, Pro Max in landscape).
+                // Phones keep the original order: today, yesterday, streak, last 7 days, goals.
+                AdaptiveColumns {
+                    TodayCard(day: today)
+                    if store.entry(yesterday) == nil {
+                        YesterdayCard(day: yesterday)
+                    }
+                } secondary: {
+                    StreakCard(today: today)
+                    RecentDaysCard(today: today)
+                    if settings.weeklyLimit > 0 || settings.dryDaysGoal > 0 {
+                        GoalsCard(today: today)
+                    }
                 }
             }
             .padding(.horizontal, 16)
             .padding(.bottom, 28)
+            .contentColumn()
         }
         .background(Theme.background)
     }
@@ -30,13 +36,19 @@ struct TodayView: View {
     private func header(_ today: DayKey) -> some View {
         HStack(alignment: .bottom) {
             VStack(alignment: .leading, spacing: 2) {
+                // Long weekday names (Malayalam, Greek, Finnish…) shrink rather than wrap on a 375-point iPhone SE.
                 Text(verbatim: Fmt.weekdayName(today))
                     .font(.system(size: 34, weight: .bold, design: .rounded))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
                 Text(verbatim: Fmt.fullDate(today))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
             }
-            Spacer()
+            .layoutPriority(1)
+            Spacer(minLength: 8)
             Wordmark(size: 17)
                 .padding(.bottom, 6)
         }
@@ -201,6 +213,8 @@ private struct StreakCard: View {
                     .foregroundStyle(.secondary)
                 Text("\(streak.current) days")
                     .font(.system(size: 34, weight: .bold, design: .rounded))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
                     .contentTransition(.numericText())
                 Text("Best: \(Text("\(streak.best) days"))")
                     .font(.subheadline)
