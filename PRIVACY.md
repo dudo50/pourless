@@ -11,7 +11,7 @@ Pourless does not collect any personal data.
 - If you share a recap image or export a backup file, it goes wherever you send it.
 - If you turn on **Include in iPhone backups**, your journal becomes part of your iCloud or computer backup, which Apple or your computer handles.
 
-**Live tally.** If you turn on the live tally in Settings (**Pop up with reminder** on iOS 26 and later, **Show on Lock Screen** before that), the day's drink count and breakdown appear on your Lock Screen and, when it pops up with your reminder, in the Dynamic Island. iOS may also show them on a paired Apple Watch. Anyone who can see your Lock Screen can see that count. The app schedules and updates it on the device; no push notifications or servers are involved. Close it for the day with the ✕ on the Lock Screen, or turn it off in Settings.
+**Live tally.** If you turn on the live tally in Settings (**Pop up with reminder** on iOS 26 and later, **Show on Lock Screen** before that), the day's drink count and breakdown appear on your Lock Screen and, when it pops up with your reminder, in the Dynamic Island (or at the top of the screen on iPhones without one). iOS may also show them on a paired Apple Watch. Anyone who can see your Lock Screen can see that count. The app schedules and updates it on the device; no push notifications or servers are involved. Close it for the day with the ✕ on the Lock Screen, or turn it off in Settings.
 
 **What the app does not do.**
 

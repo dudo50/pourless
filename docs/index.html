@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pourless – private alcohol tracker &amp; dry-day calendar for iPhone</title>
+<meta name="description" content="Pourless is a free, open-source alcohol tracker for iPhone. Log dry days in one tap, count drinks, see streaks and insights. Offline, no account, no ads, 51 languages.">
+<meta name="keywords" content="alcohol tracker, drink tracker, sober tracker, dry day counter, sobriety calendar, drink less app, iPhone, iOS, SwiftUI, open source, privacy">
+<link rel="canonical" href="https://dudo50.github.io/pourless/">
+<meta name="theme-color" content="#2F5D50">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pourless">
+<meta property="og:title" content="Pourless – private alcohol tracker & dry-day calendar for iPhone">
+<meta property="og:description" content="Log a dry day in one tap, count what you had on the others, and watch your months fill with colour. Offline, no account, no ads.">
+<meta property="og:url" content="https://dudo50.github.io/pourless/">
+<meta property="og:image" content="https://dudo50.github.io/pourless/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Pourless app screens: Today, Calendar and Insights">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pourless – private alcohol tracker for iPhone">
+<meta name="twitter:description" content="Free, open-source, offline drink tracker and dry-day calendar. 51 languages.">
+<meta name="twitter:image" content="https://dudo50.github.io/pourless/social-preview.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Pourless",
+      "description": "A calm, private drink calendar for iPhone. Log dry days, count drinks, track streaks and see insights. Works offline with no account, ads or analytics.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "iOS 18 or later",
+      "isAccessibleForFree": true,
+      "inLanguage": ["ar","bg","bn","ca","cs","da","de","el","en","es","fi","fr","gu","he","hi","hr","hu","id","it","ja","kk","kn","ko","lt","ml","mr","ms","nb","nl","or","pa","pl","pt","ro","ru","sk","sl","sv","ta","te","th","tr","uk","ur","vi","zh-Hans","zh-Hant"],
+      "url": "https://dudo50.github.io/pourless/",
+      "image": "https://dudo50.github.io/pourless/social-preview.png",
+      "screenshot": [
+        "https://dudo50.github.io/pourless/screenshots/today.png",
+        "https://dudo50.github.io/pourless/screenshots/cal.png",
+        "https://dudo50.github.io/pourless/screenshots/insights.png"
+      ],
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Pourless",
+      "codeRepository": "https://github.com/dudo50/pourless",
+      "programmingLanguage": "Swift",
+      "runtimePlatform": "iOS",
+      "license": "https://opensource.org/licenses/MIT"
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --page: #EEF1EA; --card: #FFFFFF; --ink: #1D2A24; --muted: #55635B;
+    --forest: #2F5D50; --sage: #5A957A; --amber: #EDC66A; --terracotta: #E08A55; --brick: #A7432F;
+    --radius: 24px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --page: #0E1612; --card: #17211C; --ink: #E8EEE9; --muted: #9DAAA2; --forest: #7FB89D; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 17px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--forest); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; color: var(--ink); text-decoration: none; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+    font-weight: 700; text-decoration: none; background: var(--forest); color: #fff;
+  }
+  .btn.secondary { background: transparent; color: var(--forest); box-shadow: inset 0 0 0 2px var(--forest); }
+  .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding: 32px 0 56px; }
+  h1 { font-size: clamp(36px, 5.4vw, 60px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -0.02em; }
+  .lede { font-size: 20px; color: var(--muted); margin: 0 0 24px; max-width: 34em; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .pills li { background: var(--card); border-radius: 999px; padding: 6px 14px; font-size: 15px; font-weight: 600; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .phones { position: relative; height: 520px; }
+  .phones img {
+    position: absolute; width: 46%; border-radius: 28px;
+    box-shadow: 0 24px 48px rgba(0,0,0,.18);
+  }
+  .phones img:nth-child(1) { left: 0; top: 40px; }
+  .phones img:nth-child(2) { left: 27%; top: 0; z-index: 2; }
+  .phones img:nth-child(3) { right: 0; top: 40px; }
+  section { padding: 48px 0; }
+  h2 { font-size: 32px; line-height: 1.15; margin: 0 0 24px; letter-spacing: -0.01em; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--card); border-radius: var(--radius); padding: 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; vertical-align: 1px; }
+  .langs { color: var(--muted); }
+  footer { padding: 40px 0 56px; color: var(--muted); font-size: 15px; }
+  @media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; }
+    .phones { height: 390px; max-width: 460px; }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./"><img src="icon.png" alt="">Pourless</a>
+    <a class="btn secondary" href="https://github.com/dudo50/pourless">★ Star on GitHub</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>A private alcohol tracker &amp; dry-day calendar for iPhone</h1>
+        <p class="lede">Log a dry day in one tap, count what you had on the others, and watch your months fill with colour. Pourless never connects to the internet.</p>
+        <ul class="pills">
+          <li>Coming soon to the App Store</li><li>Offline</li><li>No account</li><li>No ads or tracking</li><li>51 languages</li><li>Free &amp; open source</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/dudo50/pourless">Get the source on GitHub</a>
+          <a class="btn secondary" href="https://github.com/dudo50/pourless#build-and-run">Build it yourself</a>
+        </div>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <img src="screenshots/today.png" alt="">
+        <img src="screenshots/cal.png" alt="">
+        <img src="screenshots/insights.png" alt="">
+      </div>
+    </div>
+
+    <section>
+      <h2>Everything you need to drink less</h2>
+      <div class="grid">
+        <div class="card"><h3>One-tap logging</h3><p>Mark a dry day, or count beer, wine, spirits and cocktails. Add a note if you like.</p></div>
+        <div class="card"><h3>Colour calendar</h3><p><span class="dot" style="background:var(--sage)"></span>Every day becomes a dot. Month and year views show the pattern at a glance.</p></div>
+        <div class="card"><h3>Streaks &amp; milestones</h3><p>Your current dry streak, your best one, and a ring counting down to the next milestone.</p></div>
+        <div class="card"><h3>Insights</h3><p>Dry-day rate, weekly average, heaviest day, a weekday pattern and a breakdown by drink.</p></div>
+        <div class="card"><h3>Live tally</h3><p>Add drinks from the Lock Screen, the Dynamic Island or a paired Apple Watch without opening the app.</p></div>
+        <div class="card"><h3>Goals &amp; reminders</h3><p>A weekly drink limit, a dry-days target and a gentle daily reminder you can answer with a long press.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Fits every iPhone</h2>
+      <div class="grid">
+        <div class="card"><h3>iPhone SE to Pro Max</h3><p>A single column that holds together on 375-point screens, even in long languages.</p></div>
+        <div class="card"><h3>iPhone Duo</h3><p>Unfold it and Today, Calendar and Insights spread into two columns, with six months per row in the year view.</p></div>
+        <div class="card"><h3>With or without a Dynamic Island</h3><p>The live tally opens in the island where there is one, and at the top of the screen where there isn't.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Private by design</h2>
+      <p class="lede">Your journal is a single file on your iPhone. No servers, no analytics, no third-party code. Backups to iCloud are off unless you turn them on. Read the <a href="https://github.com/dudo50/pourless/blob/main/PRIVACY.md">privacy policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>In your language</h2>
+      <p class="langs">Arabic, Bangla, Bulgarian, Catalan, Chinese (Simplified, Traditional and Hong Kong), Croatian, Czech, Danish, Dutch, English, Finnish, French (France and Canada), German, Greek, Gujarati, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Kannada, Kazakh, Korean, Lithuanian, Malay, Malayalam, Marathi, Norwegian Bokmål, Odia, Polish, Portuguese (Brazil and Portugal), Punjabi, Romanian, Russian, Slovak, Slovenian, Spanish (Spain and Latin America), Swedish, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu and Vietnamese. Native speakers can <a href="https://github.com/dudo50/pourless/issues/new?template=translation.yml">suggest better wording</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    Pourless is a self-tracking tool, not medical advice. If you are worried about your drinking, please talk to a doctor or a local support service.<br>
+    MIT licensed · <a href="https://github.com/dudo50/pourless">github.com/dudo50/pourless</a>
+  </footer>
+</div>
+</body>
+</html>

@@ -70,6 +70,7 @@ struct WelcomeView: View {
                     .multilineTextAlignment(.center)
             }
             .padding(24)
+            .contentColumn(maxWidth: Layout.readableWidth)
         }
         .background(Theme.background)
         .fontDesign(.rounded)

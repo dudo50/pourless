@@ -138,6 +138,7 @@ struct SettingsView: View {
             }
             .scrollContentBackground(.hidden)
             .background(Theme.background)
+            .readableFormWidth()
             .navigationTitle("Settings")
             .task { refreshAuthorization() }
             .fileExporter(
@@ -206,7 +207,12 @@ struct SettingsView: View {
             if !popsUp {
                 Text("Add drinks from the Lock Screen or a paired Apple Watch, without opening the app.")
             } else if settings.reminderEnabled {
-                Text("When your reminder arrives, a live tally opens in the Dynamic Island and stays on the Lock Screen, so you can add drinks without opening the app.")
+                // iPhone SE, 11–14 and 16e have no Dynamic Island: the tally shows as a banner instead.
+                if DeviceTraits.hasDynamicIsland {
+                    Text("When your reminder arrives, a live tally opens in the Dynamic Island and stays on the Lock Screen, so you can add drinks without opening the app.")
+                } else {
+                    Text("When your reminder arrives, a live tally appears at the top of the screen and stays on the Lock Screen, so you can add drinks without opening the app.")
+                }
             } else {
                 Text("Turn on the daily reminder first. The live tally pops up with it.")
             }
