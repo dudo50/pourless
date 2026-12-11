@@ -24,10 +24,14 @@
 </p>
 
 <p align="center">
+  <b>Coming soon to the App Store.</b> Until then, you can <a href="#build-and-run">build it from source</a> in a few minutes.
+</p>
+
+<p align="center">
   <img src="docs/screenshots/today.png" width="200" alt="Today screen: log a dry day or count drinks">
   <img src="docs/screenshots/cal.png" width="200" alt="Calendar: every day as a coloured dot">
   <img src="docs/screenshots/insights.png" width="200" alt="Insights: dry-day rate, weekly average and weekday pattern">
-  <img src="docs/screenshots/exportyear.png" width="200" alt="Share image: a year of dry days as a picture">
+  <img src="docs/screenshots/share.png" width="200" alt="Share image: a month of dry days as a picture">
 </p>
 
 Pourless is a free, open-source **alcohol tracker** for people who want to drink less, take a break or stay sober, without handing their data to anyone. It's a **sober day counter**, a **drink diary** and a **habit calendar** in one, and it works completely offline.
